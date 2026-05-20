@@ -1,0 +1,23 @@
+# 编译生成的二进制文件
+echo_client
+echo_server
+example
+liso_server
+
+# 编译中间产物
+obj/
+
+# Flex/Bison 自动生成的代码
+src/lex.yy.c
+src/y.tab.c
+src/y.tab.h
+
+# 运行日志
+access.log
+error.log
+
+# CGI 参考实现（与 cgi-bin/ 重复，含压缩包和嵌套副本）
+cgi/
+
+# IDE 配置（如需上传可删除此行）
+# .vscode/
